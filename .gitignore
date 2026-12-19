@@ -1,0 +1,6 @@
+node_modules/
+ecommerce/node_modules/
+.env
+ecommerce/.env
+.DS_Store
+*.log
